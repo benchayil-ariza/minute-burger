@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #E31837;
+  --color-secondary: #FFBC0D;
+  --color-accent: #27251F;
+  --color-cream: #F5EBDC;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Oswald', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-accent font-sans;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap');
